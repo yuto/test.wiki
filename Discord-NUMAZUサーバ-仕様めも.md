@@ -26,5 +26,6 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 | | Twitter | Instagram | blog |
 |---|:---:|:---:|:---:|
-|伊波 杏樹|1 |2 |3 |
-|逢田 梨香子|4 |5 |6 |
+|伊波 杏樹|[@anju_inami](https://twitter.com/anju_inami)|[@anju_inami](https://instagram.com/anju_inami/)|[LINE BLOG: anju_inami](https://lineblog.me/anju_inami/)|
+|逢田 梨香子|[@rikako_aida](https://twitter.com/rikako_aida)|[@aida_rikako_](https://instagram.com/aida_rikako_)| |
+|諏訪 ななか|[@suwananaka](https://twitter.com/suwananaka)|[@n.suwawagram](https://instagram.com/n.suwawagram/)| |
