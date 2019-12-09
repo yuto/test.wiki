@@ -6,7 +6,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 チャンネルの一覧とその仕様
 
-## bot_general
+## #bot_general
 
 以下の情報を収集
 
@@ -20,7 +20,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 * [ラブライブ!シリーズ公式チャンネル](https://www.youtube.com/channel/UCTkyJbRhal4voLZxmdRSssQ)
 
-## bot_aqours_cast
+## #bot_aqours_cast
 
 以下、キャストごとに収集対象を表で示す。空欄は無し。
 
