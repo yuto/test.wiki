@@ -10,13 +10,22 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 ## #bot_general
 
-以下の情報を収集
+以下の更新情報を収集しメッセージ送信を行う。
 
 ### Twitter
 
 * [@lovelive_staff](https://twitter.com/lovelive_staff)
 * [@okazuon](https://twitter.com/okazuon)
 * [@oyonesun](https://twitter.com/oyonesun)
+* [@lovelive_SIF](https://twitter.com/lovelive_SIF)
+* [@lovelive_SIF_AC](https://twitter.com/lovelive_SIF_AC)
+* [@LLAS_STAFF](https://twitter.com/LLAS_STAFF)
+* [@loveliveseries](https://twitter.com/loveliveseries)
+* [@LLS_numazuSA](https://twitter.com/LLS_numazuSA)
+* [@LLSPremiumShop](https://twitter.com/LLSPremiumShop)
+* [@reald_lls](https://twitter.com/reald_lls)
+* [@LL_kitchencar](https://twitter.com/LL_kitchencar)
+* [@all_odaiba](https://twitter.com/all_odaiba)
 
 ### YouTube
 
@@ -24,7 +33,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 ## #bot_aqours_cast
 
-以下、キャストごとに収集対象を表で示す。空欄は無し。
+便宜上、Saint Snowキャストもこのチャンネルに。以下キャストごとに収集対象を表で示す。空欄は取得設定していないもの。
 
 | | Twitter | Instagram | blog |
 |---|:---:|:---:|:---:|
@@ -37,3 +46,27 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 |高槻 かなこ|[@Kanako_tktk](https://twitter.com/Kanako_tktk)|[@kanako.tktk](https://instagram.com/kanako.tktk/)| |
 |鈴木 愛奈|[@aina_suzuki723](https://twitter.com/aina_suzuki723)|[@ainyasuzuki](https://instagram.com/ainyasuzuki/)| |
 |降幡 愛|[@furihata_ai](https://twitter.com/furihata_ai)|[@furihatagram](https://instagram.com/furihatagram/)| |
+|佐藤 日向|[@satohina1223](https://twitter.com/satohina1223)|[@satohina1223](https://instagram.com/satohina1223/)| |
+|田野 アサミ|[@asami_manager](https://twitter.com/asami_manager)|[@tano_asami](https://instagram.com/tano_asami/)| |
+
+## #bot_aqours_etc
+
+ファンクラブ、出演番組など
+
+* [@anju_rcc](https://twitter.com/anju_rcc)
+* [@RARARAdio_ag](https://twitter.com/RARARAdio_ag)
+* [@marugoto_rikako](https://twitter.com/marugoto_rikako)
+* [@rikako_kyujitsu](https://twitter.com/rikako_kyujitsu)
+* [@Shuka_staff](https://twitter.com/Shuka_staff)
+* [@ShukaOfficialFC](https://twitter.com/ShukaOfficialFC)
+* [@staff_nanaka](https://twitter.com/staff_nanaka)
+* [@suwaworld_info](https://twitter.com/suwaworld_info)
+* [@Suwawa_MyMelody](https://twitter.com/Suwawa_MyMelody)
+* [@AinaSuzuki_Info](https://twitter.com/AinaSuzuki_Info)
+* [@and_aikaFC](https://twitter.com/and_aikaFC)
+* [@hamuriha](https://twitter.com/hamuriha)
+* [@aika_1stbook](https://twitter.com/aika_1stbook)
+* [@TKTK_style](https://twitter.com/TKTK_style)
+* [@BlooDyeOfficial](https://twitter.com/BlooDyeOfficial)
+* [@Furi_itoshiki](https://twitter.com/Furi_itoshiki)
+* [@furirin_iC](https://twitter.com/furirin_iC)
