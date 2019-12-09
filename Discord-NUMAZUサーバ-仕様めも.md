@@ -70,3 +70,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 * [@BlooDyeOfficial](https://twitter.com/BlooDyeOfficial)
 * [@Furi_itoshiki](https://twitter.com/Furi_itoshiki)
 * [@furirin_iC](https://twitter.com/furirin_iC)
+
+## #bot_nijigasaki_cast
+
+まとめ中
