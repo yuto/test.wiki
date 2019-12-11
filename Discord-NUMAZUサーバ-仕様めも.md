@@ -6,9 +6,9 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 # チャンネル
 
-チャンネルの一覧とその仕様
+チャンネルの一覧とその仕様。ちなみにチャンネル名はDiscordの仕様により大文字が使用できないのでご了承ください。
 
-## #bot_general
+## #公式・スタッフ
 
 以下の更新情報を収集しメッセージ送信を行う。
 
@@ -31,7 +31,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 
 * [ラブライブ!シリーズ公式チャンネル](https://www.youtube.com/channel/UCTkyJbRhal4voLZxmdRSssQ)
 
-## #bot_aqours_cast
+## #aqours_キャスト
 
 便宜上、Saint Snowキャストもこのチャンネルに。以下キャストごとに収集対象を表で示す。空欄は取得設定していないもの。
 
@@ -49,7 +49,7 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 |佐藤 日向|[@satohina1223](https://twitter.com/satohina1223)|[@satohina1223](https://instagram.com/satohina1223/)| |
 |田野 アサミ|[@asami_manager](https://twitter.com/asami_manager)|[@tano_asami](https://instagram.com/tano_asami/)| |
 
-## #bot_aqours_etc
+## #aqours_その他
 
 ファンクラブ、出演番組など
 
@@ -71,9 +71,19 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 * [@Furi_itoshiki](https://twitter.com/Furi_itoshiki)
 * [@furirin_iC](https://twitter.com/furirin_iC)
 
-## #bot_nijigasaki_cast
+## #虹ヶ咲_キャスト
 
-まとめ中
+| | Twitter | Instagram | blog |
+|---|:---:|:---:|:---:|
+|大西 亜玖璃|[@aguri_onishi](https://twitter.com/aguri_onishi)| | |
+|相良 茉優|[@MayuSgr](https://twitter.com/MayuSgr)| | |
+|前田 佳織里|[@kaor1n_n](https://twitter.com/kaor1n_n)| | |
+|久保田 未夢|[@iRis_k_miyu](https://twitter.com/iRis_k_miyu)|[@iris__k__miyu](https://instagram.com/iris__k__miyu/)| |
+|村上 奈津実|[@natyaaaaaaan07](https://twitter.com/natyaaaaaaan07)| | |
+|鬼頭 明里|[@kitoakari_1016](https://twitter.com/kitoakari_1016)|[@kitoakari_staff](https://instagram.com/kitoakari_staff/)| |
+|楠木 ともり|[@tomori_kusunoki](https://twitter.com/tomori_kusunoki)| | |
+|指出 毬亜|[@sashide_m](https://twitter.com/sashide_m)| | |
+|田中 ちえ美|[@t_chiemi1006](https://twitter.com/t_chiemi1006)| | |
 
 ## #雑談
 
