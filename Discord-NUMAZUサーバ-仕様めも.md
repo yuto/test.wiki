@@ -85,6 +85,20 @@ DiscordのNUMAZUサーバにある各種情報収集用チャネルのまとめ
 |指出 毬亜|[@sashide_m](https://twitter.com/sashide_m)| | |
 |田中 ちえ美|[@t_chiemi1006](https://twitter.com/t_chiemi1006)| | |
 
+## #μs_キャスト
+
+| | Twitter | Instagram | blog |
+|---|:---:|:---:|:---:|
+|新田 恵海|[@Nitta_Emi](https://twitter.com/Nitta_Emi)|[@tnstagram1210](https://instagram.com/tnstagram1210/)| |
+|南條 愛乃|[@nanjolno](https://twitter.com/nanjolno)|[@nanjolno](https://instagram.com/nanjolno/)| |
+|内田 彩|[@aya_uchida](https://twitter.com/aya_uchida)|[@aya_uchi_da](https://instagram.com/aya_uchi_da/)| |
+|三森 すずこ|[@mimori_suzuko](https://twitter.com/mimori_suzuko)| | |
+|飯田 里穂|[@rippialoha](https://twitter.com/rippialoha)|[@rippi_ii](https://instagram.com/rippi_ii/)| |
+|Pile|[@pile_eric](https://twitter.com/pile_eric)|[@pi_channnn52](https://instagram.com/pi_channnn52/)| |
+|楠田 亜衣奈|[@kusudaaina](https://twitter.com/kusudaaina)|[@kusudaaina](https://instagram.com/kusudaaina/)| |
+|久保 ユリカ|[@INFO_shikaco](https://twitter.com/INFO_shikaco)|[@shi_ka_co](https://instagram.com/shi_ka_co/)| |
+|徳井 青空|[@tokui_sorangley](https://twitter.com/tokui_sorangley)| | |
+
 ## #雑談
 
 雑談用。bot_* チャンネル内での直接会話はなるべくせず、用があったらこちらへ。
